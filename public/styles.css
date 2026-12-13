@@ -76,7 +76,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px soli
 .hero-cuy { width: 100%; filter: drop-shadow(0 3px 0 #ffe8c8) drop-shadow(1px 5px 0 #442545b0); transform-origin: 50% 90%; animation: cuy-hop 4.2s ease-out infinite; }
 .hero-hop span { position: absolute; top: 11%; left: -12%; border: 1.5px solid var(--ink); border-radius: 8px 11px 10px 9px; padding: 3px 7px; color: var(--ink); background: #ffcf67; font-weight: 900; font-size: clamp(.55rem, 1.2vw, .88rem); transform: rotate(-16deg); box-shadow: 2px 3px 0 #43234299; }
 
-.ticker { position: relative; z-index: 2; overflow: hidden; background: var(--rose); color: var(--ink); border-block: 1px solid #55273f; transform: rotate(-1.7deg) scale(1.025); transform-origin: 50% 50%; box-shadow: 0 4px 0 #331b39; }
+.ticker { position: relative; z-index: 2; overflow: hidden; background: var(--rose); color: var(--ink); border-block: 1px solid #55273f; transform: skewY(-1.7deg); box-shadow: 0 4px 0 #331b39; }
 .ticker-track { width: max-content; display: flex; align-items: center; gap: 22px; padding: 11px 11px; font-size: clamp(.65rem, 1.2vw, .83rem); font-weight: 900; letter-spacing: .15em; white-space: nowrap; animation: marquee 30s linear infinite; }
 .ticker-track b { color: #7e294b; font-size: 1.12rem; line-height: 1; }
 
