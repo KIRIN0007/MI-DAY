@@ -1,0 +1,10 @@
+services:
+  - type: web
+    runtime: static
+    name: dayana-dia-13
+    buildCommand: test -f public/index.html && test -f public/media/historia.mp4
+    staticPublishPath: ./public
+    headers:
+      - path: /*
+        name: X-Robots-Tag
+        value: noindex
