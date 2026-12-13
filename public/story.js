@@ -13,6 +13,16 @@ const motion = window.matchMedia('(prefers-reduced-motion: reduce)');
 const confetti = document.querySelector('.confetti');
 let lastFilmTrigger = null;
 
+const mobileNav = document.querySelector('.mobile-nav');
+mobileNav.addEventListener('click', (event) => {
+  if (event.target.closest('nav a')) mobileNav.open = false;
+});
+mobileNav.addEventListener('keydown', (event) => {
+  if (event.key !== 'Escape' || !mobileNav.open) return;
+  mobileNav.open = false;
+  mobileNav.querySelector('summary').focus();
+});
+
 if (typeof dialog.showModal === 'function') {
   document.querySelectorAll('[data-film]').forEach((trigger) => {
     trigger.addEventListener('click', (event) => {

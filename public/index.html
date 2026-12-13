@@ -12,7 +12,13 @@
   <title>Un mes contigo, Dayana ♡</title>
   <link rel="icon" type="image/svg+xml" href="heart.svg">
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="calendario.css">
+  <link rel="stylesheet" href="recuerdos.css">
+  <link rel="stylesheet" href="juegos.css">
   <script src="story.js" defer></script>
+  <script src="calendario.js" defer></script>
+  <script src="recuerdos.js" defer></script>
+  <script src="juegos.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#historia-inicio">Ir a la historia</a>
@@ -22,7 +28,20 @@
       <nav class="site-nav" aria-label="Dedicatoria">
         <a href="#historia">La historia</a>
         <a href="#cartitas">Cartitas</a>
+        <a href="#calendario">Calendario</a>
+        <a href="#recuerdos">Recuerdos</a>
+        <a href="#juegos">Juegos</a>
       </nav>
+      <details class="mobile-nav">
+        <summary>Explorar <span aria-hidden="true">⌄</span></summary>
+        <nav aria-label="Secciones del regalo">
+          <a href="#historia">La historia</a>
+          <a href="#cartitas">Cartitas</a>
+          <a href="#calendario">Calendario</a>
+          <a href="#recuerdos">Recuerdos</a>
+          <a href="#juegos">Juegos</a>
+        </nav>
+      </details>
       <a class="header-date" href="#final" aria-label="Día 13, feliz aniversario"><span aria-hidden="true">✦</span> DÍA <b>13</b></a>
     </div>
   </header>
@@ -279,6 +298,31 @@
         <details class="letter-card" data-symbol="✧"><summary><span class="letter-mark" aria-hidden="true">✧</span><span class="letter-title">El plan<br>del gatito</span><span class="letter-open" aria-hidden="true">＋</span></summary><p class="letter-text">El gatito votó por flores y se quedó dormido encima del ramo. Yo voté por llevarte todas las flores y quedarme un ratito más contigo.</p></details>
         <details class="letter-card" data-symbol="♡"><summary><span class="letter-mark" aria-hidden="true">♡</span><span class="letter-title">Tu cuycito<br>favorito</span><span class="letter-open" aria-hidden="true">＋</span></summary><p class="letter-text">Guardé el chocolate y te traje flores. Mi parte favorita es que, entre tantos gatitos lindos, también te guste este cuycito.</p></details>
         <details class="letter-card" data-symbol="✦"><summary><span class="letter-mark" aria-hidden="true">✦</span><span class="letter-title">Gracias<br>por este mes</span><span class="letter-open" aria-hidden="true">＋</span></summary><p class="letter-text">Gracias por estar conmigo este primer mes. De todo lo que pasó, lo que más quiero repetir son esos ratitos en que nos olvidamos de mirar la hora.</p></details>
+      </div>
+    </section>
+    <section class="chapter calendar-chapter" id="calendario" aria-labelledby="calendario-titulo" tabindex="-1">
+      <div class="section-head">
+        <h2 class="section-title" id="calendario-titulo">Nuestro <em>día 13</em><span aria-hidden="true">.</span></h2>
+        <p>Un corazón en el calendario para celebrar cada mes juntos.</p>
+      </div>
+      <div data-calendar>
+        <noscript><p>Activa JavaScript para pasar de mes y abrir las dedicatorias del calendario.</p></noscript>
+      </div>
+    </section>
+    <section class="chapter memories-chapter" id="recuerdos" aria-labelledby="recuerdos-titulo" tabindex="-1">
+      <div class="section-head">
+        <h2 class="section-title" id="recuerdos-titulo">Nuestros <em>recuerdos</em><span aria-hidden="true">.</span></h2>
+      </div>
+      <div data-memories>
+        <noscript><p>Activa JavaScript para añadir tus fotos al álbum.</p></noscript>
+      </div>
+    </section>
+    <section class="chapter games-chapter" id="juegos" aria-labelledby="juegos-titulo" tabindex="-1">
+      <div class="section-head">
+        <h2 class="section-title" id="juegos-titulo">Juguemos <em>juntos</em><span aria-hidden="true">.</span></h2>
+      </div>
+      <div data-games>
+        <noscript><p>Activa JavaScript para abrir los juegos.</p></noscript>
       </div>
     </section>
     <section class="finale" id="final" aria-labelledby="final-titulo">
