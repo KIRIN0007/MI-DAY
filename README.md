@@ -1,0 +1,16 @@
+# Un mes contigo, Dayana
+
+Una dedicatoria animada por el primer mes, para celebrar el día 13.
+
+## Ver y editar
+
+El sitio es estático. Desde la raíz, ejecuta `python -m http.server 4173 --directory public` y abre [la vista local](http://localhost:4173). También puedes abrir `public/index.html` directamente.
+
+- Las frases, los títulos y las cartitas se editan en `public/index.html`.
+- Los colores, la composición y las animaciones están en `public/styles.css`.
+- La reproducción, las flores y los corazones interactivos están en `public/story.js`.
+- Las ilustraciones WebP y los tres videos MP4 están en `public/media`. Los videos se cargan al abrirlos.
+
+## Render
+
+El sitio estático publica `./public`. `render.yaml` contiene la configuración para desplegarlo desde GitHub. El build comprueba que estén disponibles la portada y el video principal.
