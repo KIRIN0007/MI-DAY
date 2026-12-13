@@ -15,7 +15,7 @@
   <script src="story.js" defer></script>
 </head>
 <body>
-  <a class="skip-link" href="#inicio">Ir a la historia</a>
+  <a class="skip-link" href="#historia-inicio">Ir a la historia</a>
   <header class="site-header">
     <div class="header-inner">
       <a class="brand" href="#inicio"><span class="brand-mark" aria-hidden="true">♥</span><span>De tu cuycito</span></a>
@@ -27,7 +27,196 @@
     </div>
   </header>
   <main id="inicio">
-    <section class="hero" aria-labelledby="titulo">
+    <section class="flower-act" aria-label="Apertura de flores para Dayana">
+      <div class="flower-stage">
+        <svg class="flower-garden" viewBox="-12 0 744 600" aria-hidden="true" focusable="false">
+          <defs>
+            <linearGradient id="arch-vine" x2=".3" y2="1" gradientUnits="objectBoundingBox">
+              <stop stop-color="#cbd78b"/><stop offset=".52" stop-color="#83a568"/><stop offset="1" stop-color="#587551"/>
+            </linearGradient>
+            <linearGradient id="arch-leaves" x1="0" x2="1" y2="1" gradientUnits="objectBoundingBox">
+              <stop stop-color="#d2df94"/><stop offset="1" stop-color="#597e55"/>
+            </linearGradient>
+            <radialGradient id="arch-rose-color">
+              <stop offset=".15" stop-color="#ffb29a"/><stop offset=".74" stop-color="#f17a9a"/><stop offset="1" stop-color="#a74368"/>
+            </radialGradient>
+            <linearGradient id="arch-pink-color" x2=".4" y2="1" gradientUnits="objectBoundingBox">
+              <stop stop-color="#ffd5df"/><stop offset="1" stop-color="#da76ad"/>
+            </linearGradient>
+            <path id="arch-daisy-petal" d="M-3 1C-11-5-12-20-5-24C3-30 11-22 9-13C8-7 5-2 3 2Z"/>
+            <g id="arch-daisy-shape" stroke="#4d283e" stroke-width="1.35" stroke-linejoin="round">
+              <use href="#arch-daisy-petal"/><use href="#arch-daisy-petal" transform="rotate(60)"/><use href="#arch-daisy-petal" transform="rotate(120)"/>
+              <use href="#arch-daisy-petal" transform="rotate(180)"/><use href="#arch-daisy-petal" transform="rotate(240)"/><use href="#arch-daisy-petal" transform="rotate(300)"/>
+            </g>
+            <g id="arch-white">
+              <use href="#arch-daisy-shape" fill="#fff0d3"/>
+              <circle r="7.5" fill="#f3b659" stroke="#784052" stroke-width="1.25"/>
+              <path d="M-3 0 0-3 3-1M-2 3 2 2" fill="none" stroke="#a35a53" stroke-width="1.1" stroke-linecap="round"/>
+            </g>
+            <g id="arch-gold">
+              <use href="#arch-daisy-shape" fill="#ffcc66" transform="rotate(24)"/>
+              <circle r="8" fill="#e57a6a" stroke="#784052" stroke-width="1.3"/>
+              <circle cx="-2" cy="-2" r="2" fill="#ffe4a5"/>
+            </g>
+            <g id="arch-pink">
+              <path d="M0-11C-11-35-32-25-27-9C-42-3-28 18-13 14C-16 31 9 37 16 18C34 25 45 5 22-3C36-23 10-34 0-11Z" fill="url(#arch-pink-color)" stroke="#6b3655" stroke-width="1.8"/>
+              <path d="M0-2-12-14m9 17-15 6m19-7 2 15m1-15 15 5m-17-10 11-13" fill="none" stroke="#a2467d" stroke-width="1.3" stroke-linecap="round"/>
+              <circle r="6" fill="#ffdb79"/>
+              <circle cx="-2" cy="-2" r="1.5" fill="#fff0c7"/>
+            </g>
+            <g id="arch-rose">
+              <path d="M-4-27C8-38 23-30 25-20C39-17 40-4 29 5C36 21 20 31 9 27C0 39-14 33-21 24C-40 23-42 6-30-4C-42-22-17-38-4-27Z" fill="url(#arch-rose-color)" stroke="#713554" stroke-width="1.9"/>
+              <path d="M-24 4C-24 18 1 26 16 15C30 4 19-16 4-14C-9-14-21-5-16 6C-10 16 6 12 10 5C16-6 0-10-6-3C-10 2-4 5 1 3M-25-9C-25-22-7-26 3-19M7-22C18-24 28-14 26-6M-16 24C-6 28 6 30 14 23" fill="none" stroke="#9b4169" stroke-width="1.7" stroke-linecap="round"/>
+              <path d="M-24-15C-19-22-10-22-5-19M17-20c6 2 8 5 9 8M21 15c-2 4-6 6-10 7" fill="none" stroke="#ffd0ba" stroke-width="1.8" stroke-opacity=".82" stroke-linecap="round"/>
+            </g>
+            <path id="arch-leaf-shape" d="M0 0C-12-27-38-43-61-41C-57-20-32 7 0 0Z"/>
+            <g id="arch-leaf">
+              <use href="#arch-leaf-shape" fill="url(#arch-leaves)" stroke="#425544" stroke-width="1.15"/>
+              <path d="M-4-2C-19-13-36-18-52-34m30 19-15 1m5-10-2-8" fill="none" stroke="#d7e3a0" stroke-linecap="round" opacity=".54"/>
+            </g>
+            <g id="arch-lime-leaf">
+              <use href="#arch-leaf-shape" fill="#b7c37e" stroke="#526446" stroke-width="1.15"/>
+              <path d="M-4-2C-21-13-39-24-51-35" fill="none" stroke="#f0ecaa" stroke-linecap="round" opacity=".7"/>
+            </g>
+            <path id="arch-glint" d="M0-11C1-3 2-1 9 0C2 1 1 3 0 11C-1 3-2 1-9 0C-2-1-1-3 0-11Z" fill="#ffdd9a"/>
+            <path id="arch-petal" d="M0-10C7-10 10-3 6 3C3 7-2 9-7 7C-10 0-6-9 0-10Z" fill="#ff9abb"/>
+          </defs>
+          <g class="flower-trails" fill="none" stroke-linecap="round">
+            <path class="flower-vine" pathLength="1" d="M83 570C96 540 81 494 101 447C122 395 113 344 147 286C174 241 166 204 220 157C272 111 292 91 360 67"/>
+            <path class="flower-vine" pathLength="1" d="M645 570C635 545 647 496 625 450C605 407 624 378 583 307C561 269 572 223 513 165C466 120 444 89 360 67"/>
+            <path class="flower-vine flower-vine-thin" pathLength="1" d="M50 566C114 560 105 506 78 467C61 438 85 413 102 392C131 354 97 319 123 287C148 253 150 195 198 162C233 142 229 117 271 102C292 96 327 72 360 67"/>
+            <path class="flower-vine flower-vine-thin" pathLength="1" d="M667 565C616 553 620 501 651 463C669 434 644 405 625 381C596 348 628 318 593 275C571 245 589 211 540 169C506 141 508 119 461 104C423 92 401 71 360 67"/>
+          </g>
+          <g class="flower-foliage">
+          <g transform="translate(89 561) rotate(-42) scale(1.25)"><use class="flower-leaf" style="--appear:200ms" href="#arch-lime-leaf"/></g>
+          <g transform="translate(86 542) rotate(86) scale(0.7)"><use class="flower-leaf" style="--appear:252ms" href="#arch-leaf"/></g>
+          <g transform="translate(90 512) rotate(17) scale(0.91)"><use class="flower-leaf" style="--appear:335ms" href="#arch-leaf"/></g>
+          <g transform="translate(97 486) rotate(106) scale(0.67)"><use class="flower-leaf" style="--appear:406ms" href="#arch-leaf"/></g>
+          <g transform="translate(101 456) rotate(-15) scale(1.14)"><use class="flower-leaf" style="--appear:489ms" href="#arch-lime-leaf"/></g>
+          <g transform="translate(112 418) rotate(123) scale(0.76)"><use class="flower-leaf" style="--appear:593ms" href="#arch-leaf"/></g>
+          <g transform="translate(112 396) rotate(21) scale(0.75)"><use class="flower-leaf" style="--appear:654ms" href="#arch-leaf"/></g>
+          <g transform="translate(120 373) rotate(104) scale(0.68)"><use class="flower-leaf" style="--appear:717ms" href="#arch-leaf"/></g>
+          <g transform="translate(131 343) rotate(5) scale(0.88)"><use class="flower-leaf" style="--appear:800ms" href="#arch-lime-leaf"/></g>
+          <g transform="translate(142 312) rotate(105) scale(0.83)"><use class="flower-leaf" style="--appear:885ms" href="#arch-leaf"/></g>
+          <g transform="translate(145 294) rotate(41) scale(0.72)"><use class="flower-leaf" style="--appear:934ms" href="#arch-leaf"/></g>
+          <g transform="translate(155 271) rotate(122) scale(0.65)"><use class="flower-leaf" style="--appear:998ms" href="#arch-leaf"/></g>
+          <g transform="translate(166 242) rotate(17) scale(0.98)"><use class="flower-leaf" style="--appear:1077ms" href="#arch-lime-leaf"/></g>
+          <g transform="translate(180 217) rotate(131) scale(0.66)"><use class="flower-leaf" style="--appear:1146ms" href="#arch-leaf"/></g>
+          <g transform="translate(189 195) rotate(35) scale(0.86)"><use class="flower-leaf" style="--appear:1207ms" href="#arch-leaf"/></g>
+          <g transform="translate(212 173) rotate(138) scale(0.57)"><use class="flower-leaf" style="--appear:1267ms" href="#arch-leaf"/></g>
+          <g transform="translate(218 154) rotate(61) scale(0.77)"><use class="flower-leaf" style="--appear:1319ms" href="#arch-lime-leaf"/></g>
+          <g transform="translate(245 135) rotate(152) scale(0.56)"><use class="flower-leaf" style="--appear:1372ms" href="#arch-leaf"/></g>
+          <g transform="translate(249 125) rotate(53) scale(1.03)"><use class="flower-leaf" style="--appear:1399ms" href="#arch-leaf"/></g>
+          <g transform="translate(275 109) rotate(172) scale(0.61)"><use class="flower-leaf" style="--appear:1443ms" href="#arch-leaf"/></g>
+          <g transform="translate(281 104) rotate(77) scale(0.75)"><use class="flower-leaf" style="--appear:1457ms" href="#arch-lime-leaf"/></g>
+          <g transform="translate(309 87) rotate(83) scale(0.67)"><use class="flower-leaf" style="--appear:1504ms" href="#arch-leaf"/></g>
+          <g transform="translate(337 74) rotate(94) scale(0.58)"><use class="flower-leaf" style="--appear:1539ms" href="#arch-leaf"/></g>
+          <g transform="translate(641 561) rotate(169) scale(1.23)"><use class="flower-leaf" style="--appear:200ms" href="#arch-leaf"/></g>
+          <g transform="translate(635 538) rotate(40) scale(0.84)"><use class="flower-leaf" style="--appear:263ms" href="#arch-lime-leaf"/></g>
+          <g transform="translate(633 508) rotate(174) scale(1)"><use class="flower-leaf" style="--appear:346ms" href="#arch-leaf"/></g>
+          <g transform="translate(626 482) rotate(51) scale(0.7)"><use class="flower-leaf" style="--appear:417ms" href="#arch-leaf"/></g>
+          <g transform="translate(623 453) rotate(162) scale(1.14)"><use class="flower-leaf" style="--appear:497ms" href="#arch-leaf"/></g>
+          <g transform="translate(613 422) rotate(63) scale(0.77)"><use class="flower-leaf" style="--appear:582ms" href="#arch-lime-leaf"/></g>
+          <g transform="translate(609 391) rotate(148) scale(0.92)"><use class="flower-leaf" style="--appear:668ms" href="#arch-leaf"/></g>
+          <g transform="translate(600 362) rotate(64) scale(0.69)"><use class="flower-leaf" style="--appear:747ms" href="#arch-leaf"/></g>
+          <g transform="translate(588 337) rotate(172) scale(0.93)"><use class="flower-leaf" style="--appear:816ms" href="#arch-leaf"/></g>
+          <g transform="translate(577 315) rotate(57) scale(0.73)"><use class="flower-leaf" style="--appear:877ms" href="#arch-lime-leaf"/></g>
+          <g transform="translate(574 289) rotate(145) scale(0.86)"><use class="flower-leaf" style="--appear:948ms" href="#arch-leaf"/></g>
+          <g transform="translate(561 265) rotate(57) scale(0.66)"><use class="flower-leaf" style="--appear:1014ms" href="#arch-leaf"/></g>
+          <g transform="translate(549 240) rotate(154) scale(0.91)"><use class="flower-leaf" style="--appear:1083ms" href="#arch-leaf"/></g>
+          <g transform="translate(538 217) rotate(35) scale(0.68)"><use class="flower-leaf" style="--appear:1146ms" href="#arch-lime-leaf"/></g>
+          <g transform="translate(529 196) rotate(146) scale(0.87)"><use class="flower-leaf" style="--appear:1204ms" href="#arch-leaf"/></g>
+          <g transform="translate(507 171) rotate(38) scale(0.65)"><use class="flower-leaf" style="--appear:1273ms" href="#arch-leaf"/></g>
+          <g transform="translate(496 153) rotate(141) scale(0.73)"><use class="flower-leaf" style="--appear:1322ms" href="#arch-leaf"/></g>
+          <g transform="translate(471 133) rotate(28) scale(0.59)"><use class="flower-leaf" style="--appear:1377ms" href="#arch-lime-leaf"/></g>
+          <g transform="translate(469 121) rotate(122) scale(0.81)"><use class="flower-leaf" style="--appear:1410ms" href="#arch-leaf"/></g>
+          <g transform="translate(446 108) rotate(18) scale(0.71)"><use class="flower-leaf" style="--appear:1446ms" href="#arch-leaf"/></g>
+          <g transform="translate(428 94) rotate(103) scale(0.91)"><use class="flower-leaf" style="--appear:1484ms" href="#arch-leaf"/></g>
+          <g transform="translate(403 85) rotate(9) scale(0.59)"><use class="flower-leaf" style="--appear:1509ms" href="#arch-lime-leaf"/></g>
+          <g transform="translate(380 76) rotate(77) scale(0.65)"><use class="flower-leaf" style="--appear:1534ms" href="#arch-leaf"/></g>
+          </g>
+          <g class="flower-corolla">
+          <g transform="translate(70 558) rotate(-16) scale(0.82)"><use class="flower-bloom" style="--appear:389ms" href="#arch-pink"/></g>
+          <g transform="translate(92 525) rotate(12) scale(1.18)"><use class="flower-bloom" style="--appear:525ms" href="#arch-rose"/></g>
+          <g transform="translate(113 505) rotate(21) scale(0.63)"><use class="flower-bloom" style="--appear:621ms" href="#arch-white"/></g>
+          <g transform="translate(77 478) rotate(-18) scale(0.75)"><use class="flower-bloom" style="--appear:739ms" href="#arch-white"/></g>
+          <g transform="translate(106 448) rotate(17) scale(1.02)"><use class="flower-bloom" style="--appear:726ms" href="#arch-pink"/></g>
+          <g transform="translate(112 406) rotate(-25) scale(0.88)"><use class="flower-bloom" style="--appear:889ms" href="#arch-gold"/></g>
+          <g transform="translate(113 369) rotate(-8) scale(0.98)"><use class="flower-bloom" style="--appear:1038ms" href="#arch-rose"/></g>
+          <g transform="translate(143 355) rotate(8) scale(0.63)"><use class="flower-bloom" style="--appear:1115ms" href="#arch-white"/></g>
+          <g transform="translate(113 331) rotate(-28) scale(0.65)"><use class="flower-bloom" style="--appear:1084ms" href="#arch-pink"/></g>
+          <g transform="translate(139 303) rotate(-11) scale(1.08)"><use class="flower-bloom" style="--appear:1204ms" href="#arch-pink"/></g>
+          <g transform="translate(160 271) rotate(11) scale(0.79)"><use class="flower-bloom" style="--appear:1337ms" href="#arch-white"/></g>
+          <g transform="translate(155 245) rotate(13) scale(0.76)"><use class="flower-bloom" style="--appear:1452ms" href="#arch-gold"/></g>
+          <g transform="translate(177 215) rotate(-24) scale(1.1)"><use class="flower-bloom" style="--appear:1439ms" href="#arch-rose"/></g>
+          <g transform="translate(201 204) rotate(17) scale(0.54)"><use class="flower-bloom" style="--appear:1507ms" href="#arch-pink"/></g>
+          <g transform="translate(197 183) rotate(7) scale(0.81)"><use class="flower-bloom" style="--appear:1607ms" href="#arch-white"/></g>
+          <g transform="translate(225 158) rotate(11) scale(0.92)"><use class="flower-bloom" style="--appear:1718ms" href="#arch-pink"/></g>
+          <g transform="translate(246 130) rotate(-15) scale(0.75)"><use class="flower-bloom" style="--appear:1699ms" href="#arch-gold"/></g>
+          <g transform="translate(271 120) rotate(-29) scale(0.99)"><use class="flower-bloom" style="--appear:1764ms" href="#arch-rose"/></g>
+          <g transform="translate(283 86) rotate(13) scale(0.63)"><use class="flower-bloom" style="--appear:1904ms" href="#arch-white"/></g>
+          <g transform="translate(310 90) rotate(3) scale(0.85)"><use class="flower-bloom" style="--appear:1926ms" href="#arch-pink"/></g>
+          <g transform="translate(337 75) rotate(-12) scale(0.65)"><use class="flower-bloom" style="--appear:1867ms" href="#arch-gold"/></g>
+          <g transform="translate(363 66) rotate(7) scale(1.39)"><use class="flower-bloom" style="--appear:1930ms" href="#arch-rose"/></g>
+          <g transform="translate(398 82) rotate(-15) scale(0.81)"><use class="flower-bloom" style="--appear:1916ms" href="#arch-white"/></g>
+          <g transform="translate(425 88) rotate(18) scale(0.91)"><use class="flower-bloom" style="--appear:1932ms" href="#arch-pink"/></g>
+          <g transform="translate(441 107) rotate(3) scale(0.68)"><use class="flower-bloom" style="--appear:1769ms" href="#arch-gold"/></g>
+          <g transform="translate(467 124) rotate(21) scale(0.96)"><use class="flower-bloom" style="--appear:1752ms" href="#arch-rose"/></g>
+          <g transform="translate(491 134) rotate(-13) scale(0.65)"><use class="flower-bloom" style="--appear:1757ms" href="#arch-white"/></g>
+          <g transform="translate(509 162) rotate(21) scale(0.9)"><use class="flower-bloom" style="--appear:1706ms" href="#arch-pink"/></g>
+          <g transform="translate(531 191) rotate(9) scale(0.88)"><use class="flower-bloom" style="--appear:1512ms" href="#arch-gold"/></g>
+          <g transform="translate(547 219) rotate(-5) scale(0.61)"><use class="flower-bloom" style="--appear:1462ms" href="#arch-pink"/></g>
+          <g transform="translate(552 242) rotate(19) scale(1.14)"><use class="flower-bloom" style="--appear:1426ms" href="#arch-rose"/></g>
+          <g transform="translate(582 267) rotate(-21) scale(0.67)"><use class="flower-bloom" style="--appear:1385ms" href="#arch-white"/></g>
+          <g transform="translate(581 295) rotate(10) scale(0.97)"><use class="flower-bloom" style="--appear:1194ms" href="#arch-pink"/></g>
+          <g transform="translate(605 313) rotate(0) scale(0.59)"><use class="flower-bloom" style="--appear:1174ms" href="#arch-gold"/></g>
+          <g transform="translate(597 337) rotate(16) scale(0.82)"><use class="flower-bloom" style="--appear:1135ms" href="#arch-white"/></g>
+          <g transform="translate(613 374) rotate(-18) scale(1.11)"><use class="flower-bloom" style="--appear:1057ms" href="#arch-rose"/></g>
+          <g transform="translate(597 407) rotate(-13) scale(0.69)"><use class="flower-bloom" style="--appear:851ms" href="#arch-pink"/></g>
+          <g transform="translate(627 421) rotate(12) scale(0.83)"><use class="flower-bloom" style="--appear:843ms" href="#arch-gold"/></g>
+          <g transform="translate(638 459) rotate(23) scale(1.1)"><use class="flower-bloom" style="--appear:762ms" href="#arch-pink"/></g>
+          <g transform="translate(621 486) rotate(29) scale(0.67)"><use class="flower-bloom" style="--appear:715ms" href="#arch-white"/></g>
+          <g transform="translate(640 518) rotate(-8) scale(1.16)"><use class="flower-bloom" style="--appear:512ms" href="#arch-rose"/></g>
+          <g transform="translate(650 559) rotate(21) scale(0.88)"><use class="flower-bloom" style="--appear:421ms" href="#arch-white"/></g>
+          </g>
+          <g class="flower-air">
+          <g transform="translate(24 469) rotate(0) scale(0.62)"><use class="flower-glint" style="--appear:1250ms" href="#arch-glint"/></g>
+          <g transform="translate(43 344) rotate(17) scale(0.8)"><use class="flower-glint" style="--appear:1288ms" href="#arch-glint"/></g>
+          <g transform="translate(77 227) rotate(34) scale(0.74)"><use class="flower-glint" style="--appear:1326ms" href="#arch-glint"/></g>
+          <g transform="translate(91 163) rotate(0) scale(1.15)"><use class="flower-glint" style="--appear:1364ms" href="#arch-glint"/></g>
+          <g transform="translate(156 107) rotate(17) scale(0.55)"><use class="flower-glint" style="--appear:1402ms" href="#arch-glint"/></g>
+          <g transform="translate(205 80) rotate(34) scale(0.82)"><use class="flower-glint" style="--appear:1440ms" href="#arch-glint"/></g>
+          <g transform="translate(267 52) rotate(0) scale(0.52)"><use class="flower-glint" style="--appear:1478ms" href="#arch-glint"/></g>
+          <g transform="translate(320 32) rotate(17) scale(0.69)"><use class="flower-glint" style="--appear:1516ms" href="#arch-glint"/></g>
+          <g transform="translate(405 29) rotate(34) scale(0.67)"><use class="flower-glint" style="--appear:1554ms" href="#arch-glint"/></g>
+          <g transform="translate(468 47) rotate(0) scale(0.82)"><use class="flower-glint" style="--appear:1592ms" href="#arch-glint"/></g>
+          <g transform="translate(537 94) rotate(17) scale(1.01)"><use class="flower-glint" style="--appear:1630ms" href="#arch-glint"/></g>
+          <g transform="translate(619 147) rotate(34) scale(0.55)"><use class="flower-glint" style="--appear:1668ms" href="#arch-glint"/></g>
+          <g transform="translate(654 217) rotate(0) scale(1.1)"><use class="flower-glint" style="--appear:1706ms" href="#arch-glint"/></g>
+          <g transform="translate(682 307) rotate(17) scale(0.68)"><use class="flower-glint" style="--appear:1744ms" href="#arch-glint"/></g>
+          <g transform="translate(686 440) rotate(34) scale(0.96)"><use class="flower-glint" style="--appear:1782ms" href="#arch-glint"/></g>
+          <g transform="translate(169 465) rotate(0) scale(0.47)"><use class="flower-glint" style="--appear:1820ms" href="#arch-glint"/></g>
+          <g transform="translate(517 464) rotate(17) scale(0.58)"><use class="flower-glint" style="--appear:1858ms" href="#arch-glint"/></g>
+          <g transform="translate(258 168) rotate(34) scale(0.52)"><use class="flower-glint" style="--appear:1896ms" href="#arch-glint"/></g>
+          <g transform="translate(468 166) rotate(0) scale(0.59)"><use class="flower-glint" style="--appear:1934ms" href="#arch-glint"/></g>
+          <g transform="translate(209 241) rotate(-16) scale(0.63)"><use class="flower-petal" style="--appear:1590ms" href="#arch-petal"/></g>
+          <g transform="translate(263 163) rotate(47) scale(0.62)"><use class="flower-petal" style="--appear:1682ms" href="#arch-petal"/></g>
+          <g transform="translate(474 185) rotate(90) scale(0.64)"><use class="flower-petal" style="--appear:1774ms" href="#arch-petal"/></g>
+          <g transform="translate(506 375) rotate(-63) scale(0.77)"><use class="flower-petal" style="--appear:1866ms" href="#arch-petal"/></g>
+          <g transform="translate(191 428) rotate(12) scale(0.64)"><use class="flower-petal" style="--appear:1958ms" href="#arch-petal"/></g>
+          <g transform="translate(468 483) rotate(55) scale(0.64)"><use class="flower-petal" style="--appear:2050ms" href="#arch-petal"/></g>
+          <g transform="translate(230 467) rotate(42) scale(0.77)"><use class="flower-petal" style="--appear:2142ms" href="#arch-petal"/></g>
+          </g>
+        </svg>
+        <div class="flower-message">
+          <p class="flower-date">Nuestro día <strong>13</strong></p>
+          <p class="flower-name">Dayana</p>
+          <p class="flower-dedication">Feliz primer mes, mi amor.</p>
+          <a class="button flower-enter" href="#historia-inicio">Entrar a nuestra historia <span aria-hidden="true">↓</span></a>
+        </div>
+      </div>
+    </section>
+    <section class="hero" id="historia-inicio" aria-labelledby="titulo" tabindex="-1">
       <div class="hero-inner">
         <div class="hero-copy">
           <p class="eyebrow"><span aria-hidden="true">✦</span> Hoy es nuestro día 13</p>
